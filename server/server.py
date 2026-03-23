@@ -4,7 +4,7 @@ import os
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from server.strategy import CustomFedAvg
+from strategy import CustomFedAvg
 
 def start_server(num_rounds=5):
     strategy = CustomFedAvg(

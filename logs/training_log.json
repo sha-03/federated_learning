@@ -1,7 +1,87 @@
 [
   {
-    "event": "Centralized Baseline",
-    "accuracy": 0.9795,
-    "type": "baseline"
+    "event": "Client training completed",
+    "type": "client_0",
+    "timestamp": 1774250814.0980754
+  },
+  {
+    "event": "Weights sent to server (with DP noise)",
+    "type": "client_0",
+    "timestamp": 1774250814.1379104
+  },
+  {
+    "event": "Client training completed",
+    "type": "client_2",
+    "timestamp": 1774250814.3798373
+  },
+  {
+    "event": "Weights sent to server (with DP noise)",
+    "type": "client_1",
+    "timestamp": 1774250814.4138613
+  },
+  {
+    "event": "Aggregation completed",
+    "round": 4,
+    "clients_participated": 3,
+    "type": "server",
+    "timestamp": 1774250814.5512228
+  },
+  {
+    "event": "Round completed",
+    "round": 4,
+    "accuracy": 0.9864,
+    "loss": 0.041731126606464386,
+    "type": "server",
+    "timestamp": 1774250817.6184154
+  },
+  {
+    "event": "Client training started",
+    "type": "client_1",
+    "timestamp": 1774250817.6917946
+  },
+  {
+    "event": "Client training started",
+    "type": "client_2",
+    "timestamp": 1774250817.7307198
+  },
+  {
+    "event": "Client training started",
+    "type": "client_0",
+    "timestamp": 1774250817.7445555
+  },
+  {
+    "event": "Client training completed",
+    "type": "client_2",
+    "timestamp": 1774250830.2191076
+  },
+  {
+    "event": "Weights sent to server (with DP noise)",
+    "type": "client_1",
+    "timestamp": 1774250830.263324
+  },
+  {
+    "event": "Client training completed",
+    "type": "client_0",
+    "timestamp": 1774250830.3111062
+  },
+  {
+    "event": "Weights sent to server (with DP noise)",
+    "type": "client_0",
+    "timestamp": 1774250830.3470995
+  },
+  {
+    "event": "Aggregation completed",
+    "round": 5,
+    "clients_participated": 3,
+    "type": "server",
+    "timestamp": 1774250830.4694622
+  },
+  {
+    "event": "Round completed",
+    "round": 5,
+    "accuracy": 0.9860000000000001,
+    "loss": 0.040994949638843536,
+    "type": "server",
+    "timestamp": 1774250833.6345713
   }
 ]
