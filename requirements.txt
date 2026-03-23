@@ -1,0 +1,6 @@
+flwr>=1.7.0
+torch
+torchvision
+fastapi
+uvicorn
+numpy

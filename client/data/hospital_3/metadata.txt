@@ -1,0 +1,2 @@
+Hospital 3 Data Partition. Samples: 20000
+Raw data MUST NEVER be sent to the server. Only model parameters can be transmitted.
